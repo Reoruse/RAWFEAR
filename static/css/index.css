@@ -1,5 +1,72 @@
-body {
+/* Dark theme */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --page-bg: #07090C;
+  --page-panel: #12131b;
+  --page-text: #eaeaf2;
+  --page-muted: #aeb2c7;
+  --page-border: rgba(255, 255, 255, 0.1);
+  --page-accent: #B3252A;
+}
+
+html[data-theme="dark"] body {
   font-family: 'Noto Sans', sans-serif;
+  background:
+    radial-gradient(1200px 600px at 10% -10%, rgba(179, 37, 42, 0.16), transparent 60%),
+    radial-gradient(900px 600px at 110% 10%, rgba(179, 37, 42, 0.08), transparent 60%),
+    var(--page-bg);
+  color: var(--page-text);
+}
+
+html[data-theme="dark"] .title,
+html[data-theme="dark"] .publication-title,
+html[data-theme="dark"] .publication-conf {
+  color: var(--page-text);
+}
+
+html[data-theme="dark"] .publication-venue {
+  color: var(--page-muted);
+}
+
+html[data-theme="dark"] .project-navbar {
+  background: rgba(7, 9, 12, 0.92);
+  border-bottom-color: var(--page-border);
+}
+
+html[data-theme="dark"] .project-navbar .navbar-item,
+html[data-theme="dark"] .project-navbar .navbar-link {
+  color: var(--page-text);
+  background-color: transparent;
+}
+
+html[data-theme="dark"] .project-navbar a.navbar-item:hover,
+html[data-theme="dark"] .project-navbar .navbar-link:hover,
+html[data-theme="dark"] .project-navbar a.navbar-item:focus-visible,
+html[data-theme="dark"] .project-navbar .navbar-link:focus-visible {
+  color: #ffffff;
+  background-color: rgba(179, 37, 42, 0.28);
+}
+
+html[data-theme="dark"] .project-navbar .navbar-item.has-dropdown:hover > .navbar-link,
+html[data-theme="dark"] .project-navbar .navbar-item.has-dropdown:focus-within > .navbar-link {
+  color: #ffffff;
+  background-color: rgba(179, 37, 42, 0.28);
+}
+
+html[data-theme="dark"] .project-navbar .navbar-dropdown {
+  background: var(--page-panel);
+  border-color: var(--page-border);
+}
+
+html[data-theme="dark"] .project-navbar .navbar-burger span {
+  background-color: var(--page-text);
+}
+
+html[data-theme="dark"] .project-navbar .navbar-menu {
+  background: rgba(7, 9, 12, 0.98);
+}
+html[data-theme="dark"] .project-navbar .navbar-link::after {
+  border-color: #B3252A;
 }
 
 
@@ -70,8 +137,11 @@ body {
 .publication-authors {
 }
 
-.publication-authors a {
+/* .publication-authors a {
    color: hsl(204, 86%, 53%) !important;
+} */
+.publication-authors a {
+   color: #B3252A !important;
 }
 
 .publication-authors a:hover {
@@ -169,4 +239,83 @@ body {
   white-space: nowrap;
   font-size: 1rem;
   letter-spacing: -0.3px;
+}
+
+.corresponding-author {
+  margin-top: 4px;
+  color: var(--page-muted);
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+/* Sticky top nav */
+.project-section {
+  scroll-margin-top: 4.5rem;
+}
+
+.project-section .title {
+  font-family: 'Google Sans', sans-serif;
+}
+
+.project-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  padding: 0 1rem;
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  backdrop-filter: saturate(150%) blur(8px);
+}
+
+.project-navbar .navbar-brand {
+  flex: 0 0 auto;
+  align-items: center;
+}
+
+.project-navbar .project-logo {
+  padding: 0.5rem;
+}
+
+.project-navbar .project-logo img {
+  width: 32px;
+  height: 32px;
+  max-height: none;
+  object-fit: contain;
+}
+
+.project-navbar .navbar-menu {
+  flex-grow: 1;
+  align-items: center;
+}
+
+.project-navbar .project-sections {
+  flex: 1;
+  justify-content: center;
+}
+
+.project-navbar .project-original-nav {
+  flex: 0 0 auto;
+}
+
+.project-navbar .navbar-item,
+.project-navbar .navbar-link {
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 1023px) {
+  .project-navbar {
+    padding: 0;
+  }
+
+  .project-navbar .navbar-brand {
+    justify-content: space-between;
+  }
+
+  .project-navbar .navbar-menu {
+    padding: 0.5rem 1rem 1rem;
+  }
+
+  .project-navbar .project-sections {
+    display: block;
+  }
 }

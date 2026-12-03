@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-theme="dark">
+
 <head>
   <meta charset="utf-8">
-  <meta name="description"
-        content="RAWFEAR enables the reconstruction of HDR videos from sequences of LDR frames captured with alternating exposure times.">
+  <meta name="description" content="RAWFEAR enables the reconstruction of HDR videos from sequences of LDR frames captured with alternating exposure times.">
   <meta name="keywords" content="RAWFEAR, HDR, Video Reconstruction">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RAWFEAR: Robust Alignment and Warping with Features Refinement for HDR Video Reconstruction</title>
@@ -12,80 +12,76 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-
-    function gtag() {
-      dataLayer.push(arguments);
-    }
-
+    function gtag() {dataLayer.push(arguments);}
     gtag('js', new Date());
-
     gtag('config', 'G-PYVRSFMDRL');
   </script>
 
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
-        rel="stylesheet">
-
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+  <!-- CSS -->
   <link rel="stylesheet" href="./static/css/bulma.min.css">
   <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
   <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
   <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
-  <link rel="stylesheet"
-        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
   <link rel="stylesheet" href="./static/css/index.css">
+  <!-- Icons / PWA basics -->
   <link rel="icon" href="./static/images/reoruse.svg">
-
+  <!-- JavaScript -->
   <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
   <script defer src="./static/js/fontawesome.all.min.js"></script>
   <script src="./static/js/bulma-carousel.min.js"></script>
   <script src="./static/js/bulma-slider.min.js"></script>
   <script src="./static/js/index.js"></script>
 </head>
-<body>
 
-<!-- navigation bar -->
-<nav class="navbar" role="navigation" aria-label="main navigation">
+<body>
+<!-- Sticky top nav -->
+<nav class="navbar project-navbar" role="navigation" aria-label="main navigation">
   <div class="navbar-brand">
-    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+    <a class="navbar-item project-logo" href="#top" aria-label="Go to top">
+      <img src="./static/images/reoruse.svg" alt="RAWFEAR logo">
+      <span>RAWFEAR</span>
+    </a>
+    <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" aria-controls="project-navbar-menu">
       <span aria-hidden="true"></span>
       <span aria-hidden="true"></span>
       <span aria-hidden="true"></span>
     </a>
   </div>
-  <div class="navbar-menu">
-    <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
-      <a class="navbar-item">
-      <span class="icon">
-          <i class="fas fa-home"></i>
-      </span>
+  <div class="navbar-menu" id="project-navbar-menu">
+    <div class="navbar-start project-sections">
+      <a class="navbar-item" href="#abstract">Abstract</a>
+      <a class="navbar-item" href="#method">Method</a>
+      <a class="navbar-item" href="#cinematic">Cinematic Video</a>
+      <a class="navbar-item" href="#deephdrvideo">DeepHDRVideo</a>
+      <a class="navbar-item" href="#hdrvideo">HDRVideo</a>
+      <a class="navbar-item" href="#bibtex">BibTeX</a>
+    </div>
+    <div class="navbar-end project-original-nav">
+      <a class="navbar-item" href="#top" aria-label="Home">
+        <span class="icon"><i class="fas fa-home" aria-hidden="true"></i></span>
       </a>
-
       <div class="navbar-item has-dropdown is-hoverable">
-        <a class="navbar-link">
-          More Research
-        </a>
-        <div class="navbar-dropdown">
-          <a class="navbar-item">
-            Coming Soon!
-          </a>
-          <!-- <a class="navbar-item" href="https://photoshape.github.io">
-            PhotoShape
-          </a> -->
+        <a class="navbar-link">More Research</a>
+        <div class="navbar-dropdown is-right">
+          <a class="navbar-item">Coming Soon!</a>
         </div>
       </div>
     </div>
-
   </div>
 </nav>
 
 
-<!-- title and authors -->
-<section class="hero">
+<!-- Header -->
+<section class="hero" id="top">
   <div class="hero-body">
     <div class="container is-max-desktop">
       <div class="columns is-centered">
         <div class="column has-text-centered">
           <h1 class="title is-1 publication-title">RAWFEAR: Robust Alignment and Warping with Features Refinement for HDR Video Reconstruction</h1>
-          <h3 class="title is-2 publication-conf">ACDSA 2027</h3>
+          <h3 class="title is-3 publication-conf">ACDSA 2027</h3>
           <div class="is-size-5 publication-authors">
             <!-- Paper authors -->
             <span class="author-block">
@@ -102,11 +98,12 @@
               Diodomiro Baldomero Luque<sup>1,2</sup>
             </span>
           </div>
-
+          <!-- Institutions -->
           <div class="is-size-5 publication-authors">
-            <span class="author-block"><sup>1</sup>PAVIC Laboratory - Pesquisa Aplicada em Visão e Inteligência Computacional<br>
-              <sup>2</sup>Universidade Federal do Acre (UFAC)</span>
-            <span class="eql-cntrb"><small><br><sup>†</sup>indicates corresponding author</small></span>
+            <span class="author-block">
+              <!-- <sup>1</sup>PAVIC Laboratory - Pesquisa Aplicada em Visão e Inteligência Computacional · <sup>2</sup>Universidade Federal do Acre (UFAC)</span> -->
+              <sup>1</sup>PAVIC Laboratory · <sup>2</sup>University of Acre (UFAC)</span>
+            <div class="corresponding-author"><sup>†</sup> Corresponding author</div>
           </div>
 
           <!-- links -->
@@ -136,7 +133,6 @@
           <div class="column has-text-centered">
             <h1 class="title is-1 publication-title">Project website under construction</h1>
           </div>
-
           </div>
         </div>
       </div>
@@ -144,5 +140,96 @@
   </div>
 </section>
 
+<!-- Abstract -->
+<section class="section project-section" id="abstract">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          The reconstruction of High Dynamic Range (HDR) video from Low Dynamic Range (LDR) sequences is challenging due to
+          inter-frame motion, which introduces ghosting and compromises structural consistency. To address this, RAWFEAR is
+          introduced as an HDR video reconstruction model that combines optical-flow-based alignment with refined deformable
+          convolutions to improve motion compensation. A contextual interpolation stage is incorporated to enhance spatial
+          and temporal coherence across frames. The proposed model is evaluated quantitatively and qualitatively on the
+          Cinematic Video and DeepHDRVideo datasets. Experimental results show improved reconstruction quality, reduced
+          motion-related artifacts, and better preservation of structural details compared with state-of-the-art methods. 
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Method -->
+<section class="section project-section" id="method">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Method</h2>
+        <div class="content has-text-justified">
+          <!-- Add the method description and figures here. -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Cinematic Video -->
+<section class="section project-section" id="cinematic">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Cinematic Video</h2>
+        <div class="content has-text-justified">
+          <!-- Add cinematic video results here. -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DeepHDRVideo -->
+<section class="section project-section" id="deephdrvideo">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">DeepHDRVideo</h2>
+        <div class="content has-text-justified">
+          <!-- Add DeepHDRVideo results here. -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HDRVideo -->
+<section class="section project-section" id="hdrvideo">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">HDRVideo</h2>
+        <div class="content has-text-justified">
+          <!-- Add HDRVideo results here. -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BibTeX -->
+<section class="section project-section" id="bibtex">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">BibTeX</h2>
+        <div class="content has-text-justified">
+          <!-- Add the paper's BibTeX citation here. -->
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
 </body>
+
 </html>
