@@ -34,6 +34,16 @@
   <script src="./static/js/bulma-carousel.min.js"></script>
   <script src="./static/js/bulma-slider.min.js"></script>
   <script src="./static/js/index.js"></script>
+  <!-- MathJax: render LaTeX math notation -->
+  <script>
+    window.MathJax = {
+      tex: {
+        inlineMath: [['\\(', '\\)']],
+        displayMath: [['\\[', '\\]'], ['$$', '$$']]
+      }
+    };
+  </script>
+  <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
 </head>
 
 <body>
@@ -167,8 +177,17 @@
       <div class="column is-four-fifths">
         <h2 class="title is-3">Method</h2>
         <div class="content has-text-justified">
-          <!-- Add the method description and figures here. -->
+          The model takes a reference frame \(\{L^{e_1}_t\}\) and its neighboring frames \(\{L^{e_0}_{t-1}, L^{e_0}_{t+1}\}\) as
+          inputs. The Shared Encoder extracts pyramidal features, which are aligned by DSCAM in the Alignment Decoder. These
+          features are then processed by the Contextual Decoder to generate the context frame, which is combined with the LDR
+          inputs in the Merge stage to reconstruct the final HDR frame.
         </div>
+        <figure class="method-figure">
+          <img src="./static/images/RAWFEAR_network.jpg"
+               alt="Network architecture of the RAWFEAR method"
+               loading="lazy"
+               decoding="async">
+        </figure>
       </div>
     </div>
   </div>

@@ -253,8 +253,37 @@ html[data-theme="dark"] .project-navbar .navbar-link::after {
   scroll-margin-top: 4.5rem;
 }
 
+.project-section .container.is-max-desktop {
+  width: 100%;
+  max-width: 1000px !important;
+}
+
+.project-section .column.is-four-fifths {
+  width: 100%;
+  flex: none;
+}
+
 .project-section .title {
   font-family: 'Google Sans', sans-serif;
+}
+
+.method-figure {
+  width: 100%;
+  max-width: 1000px;
+  margin: 1.5rem auto 0;
+  padding: 10px;
+  overflow: hidden;
+  background: var(--page-panel);
+  border: 1px solid var(--page-border);
+  border-radius: 12px;
+}
+
+.method-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 6px;
 }
 
 .project-navbar {
