@@ -1,12 +1,12 @@
 /* Dark theme */
 html[data-theme="dark"] {
   color-scheme: dark;
-  --page-bg: #07090C;
+  --page-bg: #060A0D;
   --page-panel: #12131b;
   --page-text: #eaeaf2;
   --page-muted: #aeb2c7;
   --page-border: rgba(255, 255, 255, 0.1);
-  --page-accent: #B3252A;
+  --page-accent: #c5242c;
 }
 
 html[data-theme="dark"] body {
@@ -306,8 +306,8 @@ html[data-theme="dark"] .project-navbar .navbar-link::after {
 }
 
 .project-navbar .project-logo img {
-  width: 32px;
-  height: 32px;
+  width: 48px;
+  height: auto;
   max-height: none;
   object-fit: contain;
 }
@@ -318,8 +318,12 @@ html[data-theme="dark"] .project-navbar .navbar-link::after {
 }
 
 .project-navbar .project-sections {
-  flex: 1;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  flex: none;
   justify-content: center;
+  transform: translate(-50%, -50%);
 }
 
 .project-navbar .project-original-nav {
@@ -345,7 +349,9 @@ html[data-theme="dark"] .project-navbar .navbar-link::after {
   }
 
   .project-navbar .project-sections {
+    position: static;
     display: block;
+    transform: none;
   }
 }
 
