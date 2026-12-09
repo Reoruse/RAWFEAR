@@ -1,3 +1,8 @@
+:root {
+  --scale: 0.9;
+  --logoH: 180px;
+}
+
 /* Dark theme */
 html[data-theme="dark"] {
   color-scheme: dark;
@@ -62,6 +67,13 @@ html[data-theme="dark"] .project-navbar .navbar-burger span {
   background-color: var(--page-text);
 }
 
+html[data-theme="dark"] .project-navbar .nav-home-logo {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
 html[data-theme="dark"] .project-navbar .navbar-menu {
   background: rgba(7, 9, 12, 0.98);
 }
@@ -116,6 +128,17 @@ html[data-theme="dark"] .project-navbar .navbar-link::after {
 
 .publication-title {
     font-family: 'Google Sans', sans-serif;
+}
+
+.publication-title .title-accent {
+  color: var(--page-accent);
+}
+
+.project-header-logo img {
+  display: block;
+  width: auto;
+  height: calc(var(--logoH) * var(--scale));
+  margin: 0 auto 1rem;
 }
 
 .publication-authors {
@@ -336,6 +359,11 @@ html[data-theme="dark"] .project-navbar .navbar-link::after {
 }
 
 @media screen and (max-width: 1023px) {
+  :root {
+    --scale: 0.92;
+    --logoH: 64px;
+  }
+
   .project-navbar {
     padding: 0;
   }
@@ -356,11 +384,22 @@ html[data-theme="dark"] .project-navbar .navbar-link::after {
 }
 
 @media screen and (max-width: 768px) {
+  :root {
+    --scale: 0.86;
+    --logoH: 54px;
+  }
+
   .publication-authors {
     white-space: normal;
   }
 
   .publication-authors .author-block {
     display: inline;
+  }
+}
+
+@media screen and (max-width: 420px) {
+  :root {
+    --scale: 0.82;
   }
 }
